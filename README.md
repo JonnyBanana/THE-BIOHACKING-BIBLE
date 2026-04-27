@@ -166,6 +166,19 @@ I sincerely hope that it can also be used by other people to help them in their 
 
 
 
+
+<h3>Biomogging</h3>
+
+</BR>
+
+- <a href="https://www.biomogging.com/compounds">Structured compound reference</a>
+
+- <a href="https://www.biomogging.com/stacks">Longevity and physique stacks</a>
+
+- <a href="https://www.biomogging.com/tools/peptide-calculator">Peptide calculator</a>
+
+</BR>
+
 <h2>Bacteria</h2>
 
 
